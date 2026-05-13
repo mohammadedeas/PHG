@@ -1,0 +1,16 @@
+{
+  "Home": {
+    "hero": {
+      "title": "Become Your Strongest Self",
+      "subtitle": "Ramallah's premium fitness destination for men, women, and everyone.",
+      "ctaJoin": "Join Now",
+      "ctaSchedule": "View Schedules"
+    },
+    "genderSelector": {
+      "title": "Choose Your Experience",
+      "men": "Men",
+      "women": "Women",
+      "mixed": "Mixed"
+    }
+  }
+}

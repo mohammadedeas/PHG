@@ -1,0 +1,7 @@
+- Use TypeScript strict mode, no `any` unless justified.
+- Prefer functional components with explicit props interfaces.
+- All components must support `className` and `...rest` props.
+- Use the `cn()` utility from `@/lib/utils` for merging Tailwind classes.
+- For forms, use React Hook Form + Zod validation on both client and server.
+- Write unit tests for every new component using Vitest and Testing Library.
+- Follow the design tokens defined in tailwind.config.ts (red, gold, blue).

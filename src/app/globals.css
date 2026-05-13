@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme inline {
+  --color-red: #E63946;
+  --color-gold: #D4A843;
+  --color-blue: #457B9D;
+  --color-dark: #1A1A1A;
+  --color-card-bg: #1A1A1A;
+  --color-border-light: #2A2A2A;
+
+  --font-display: var(--font-clash-display), var(--font-tajawal), sans-serif;
+  --font-body: var(--font-plus-jakarta), var(--font-tajawal), sans-serif;
+
+  --radius-xl: 8px;
+
+  --animate-fade-up: fadeUp 0.5s ease-out;
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer base {
+  :root {
+    --red: #E63946;
+    --gold: #D4A843;
+    --blue: #457B9D;
+  }
+
+  html[dir="rtl"] {
+    direction: rtl;
+  }
+
+  html[dir="ltr"] {
+    direction: ltr;
+  }
+
+  body {
+    background-color: black;
+    color: white;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .container {
+    margin-inline: auto;
+    padding-inline: 1rem;
+  }
+}
